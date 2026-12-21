@@ -1,121 +1,248 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Freelance Software Engineer - Expert in Backend, Embedded Systems, and Cross-Platform Solutions">
-    <title>Freelance Software Engineer | Davide Cantini</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Embedded Systems &amp; Firmware Modernization | Davide Cantini</title>
+  <meta name="description" content="Independent engineering for manufacturers and R&D teams. Legacy firmware migration, test bench upgrades, protocol integration and functional verification.">
+  <link rel="canonical" href="https://cantini.dev/">
+  <link rel="alternate" hreflang="en" href="https://cantini.dev/">
+  <link rel="alternate" hreflang="it" href="https://cantini.dev/it/">
+  <link rel="alternate" hreflang="x-default" href="https://cantini.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Embedded Systems &amp; Firmware Modernization | Davide Cantini">
+  <meta property="og:description" content="Independent engineering for manufacturers and R&D teams. Legacy firmware migration, test bench upgrades, protocol integration and functional verification.">
+  <meta property="og:url" content="https://cantini.dev/">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:image" content="https://cantini.dev/assets/social.png">
+  <meta property="og:image:alt" content="Davide Cantini — Embedded systems">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./menu.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://cantini.dev/#davide-cantini",
+    "name": "Davide Cantini",
+    "url": "https://cantini.dev/",
+    "jobTitle": "Independent Engineering Consultant",
+    "email": "mailto:info@cantini.dev",
+    "sameAs": [
+      "https://linkedin.com/in/davidecantini"
+    ],
+    "knowsLanguage": [
+      "it",
+      "en"
+    ],
+    "knowsAbout": [
+      "Legacy firmware migration",
+      "Test bench modernization",
+      "Embedded systems integration",
+      "Functional verification"
+    ]
+  }
+  </script>
 </head>
+<body id="top">
+  <a class="skip button" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="i-location" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="i-scope" viewBox="0 0 24 24"><path d="M1 12h5V5h5v14h5v-7h7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-issue" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v6m0 4h.01"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 48 48"><rect x="9" y="9" width="30" height="30" rx="3"/><rect x="16" y="16" width="16" height="16" rx="1"/><path d="M15 3v6m6-6v6m6-6v6m6-6v6M15 39v6m6-6v6m6-6v6m6-6v6M3 15h6m-6 6h6m-6 6h6m-6 6h6m30-18h6m-6 6h6m-6 6h6m-6 6h6"/></symbol>
+    <symbol id="i-bench" viewBox="0 0 48 48"><rect x="3" y="7" width="42" height="31" rx="3"/><rect x="8" y="12" width="24" height="20" rx="1"/><path d="M11 23h4l3-7 4 12 3-7h4M9 41h5m20 0h5m-2-26h3m-3 5h3"/><circle cx="38.5" cy="29" r="2.7"/></symbol>
+    <symbol id="i-bridge" viewBox="0 0 48 48"><rect x="3" y="16" width="12" height="16" rx="2"/><rect x="33" y="16" width="12" height="16" rx="2"/><path d="M9 16V9h22l-4-4m4 4-4 4m12 19v7H17l4 4m-4-4 4-4M15 24h18"/><circle cx="9" cy="24" r="1"/><circle cx="39" cy="24" r="1"/></symbol>
+    <symbol id="i-verify" viewBox="0 0 48 48"><path d="M36 21V10a3 3 0 0 0-3-3h-5M12 7H7a3 3 0 0 0-3 3v30a3 3 0 0 0 3 3h16"/><rect x="12" y="4" width="16" height="7" rx="2"/><path d="M11 18h17M11 25h10M11 32h6"/><circle cx="34" cy="33" r="11"/><path d="m29 33 3.5 3.5L39 30"/></symbol>
+  </svg>
 
-<body>
-    <!-- Header / Hero Section -->
-    <header class="hero-section text-center">
-        <div class="container">
-            <!-- Avatar (or Logo) -->
-            <img src="avatar.jpeg" alt="Davide Cantini's Avatar" class="rounded-circle"
-                style="width: 120px; height: 120px;" loading="lazy">
-            <h1>Davide Cantini | Freelance Software Engineer</h1>
-            <p>Helping businesses build robust software solutions.</p>
-            <a href="#contact" class="btn btn-light mt-3">Contact Me</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">
+        <img src="./assets/mark.svg" width="40" height="40" alt="">
+        Davide Cantini
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#example">Example</a>
+        <a href="#approach">Approach</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="tools">
+        <nav class="languages" aria-label="Language">
+          <a lang="en" hreflang="en" href="./index.html" aria-label="English" aria-current="page">EN</a>
+          <span aria-hidden="true"></span>
+          <a lang="it" hreflang="it" href="./it/index.html" aria-label="Italiano">IT</a>
+        </nav>
+        <a class="button" href="#contact">Contact <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        <details class="menu">
+          <summary aria-label="Menu"><svg class="icon open" aria-hidden="true"><use href="#i-open"/></svg><svg class="icon close" aria-hidden="true"><use href="#i-close"/></svg></summary>
+          <nav aria-label="Mobile navigation">
+            <a href="#services">Services</a>
+            <a href="#example">Example</a>
+            <a href="#approach">Approach</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="eyebrow">Independent Engineering Consultant</p>
+          <h1>Modernize industrial systems without <span>losing what works.</span></h1>
+          <p class="description">I help manufacturers and engineering teams upgrade legacy firmware and test benches, solve integration problems and verify product behaviour after a change.</p>
+          <div class="actions">
+            <a class="button" href="#contact">Discuss a project <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="link" href="#services">Explore services <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+          </div>
         </div>
-    </header>
-
-    <!-- Services Section -->
-    <section class="container text-center mt-5">
-        <h2 class="section-title">Services</h2>
-        <div class="divider"></div>
-        <div class="row">
-            <!-- Cross-Platform Development -->
-            <div class="col-md-4">
-                <div class="card shadow-sm">
-                    <div class="card-body">
-                        <h5 class="card-title">Cross-Platform Development</h5>
-                        <p class="card-text">Designing and developing mobile and desktop applications using modern
-                            technologies like Flutter, delivering seamless experiences across both Android and iOS, as
-                            well as desktop platforms like Windows, Linux and macOS.</p>
-                    </div>
-                </div>
-            </div>
-            <!-- Backend Development -->
-            <div class="col-md-4">
-                <div class="card shadow-sm">
-                    <div class="card-body">
-                        <h5 class="card-title">Full-stack Development</h5>
-                        <p class="card-text">
-                            Integrating TypeScript and JavaScript front-end development with a robust back-end powered
-                            by Node.js, MySQL, MongoDB, microservices, Firebase, and other serverless solutions for
-                            efficient and scalable applications.
-                        </p>
-
-                    </div>
-                </div>
-            </div>
-            <!-- Embedded Systems Development -->
-            <div class="col-md-4">
-                <div class="card shadow-sm">
-                    <div class="card-body">
-                        <h5 class="card-title">Embedded Development</h5>
-                        <p class="card-text">Designing and developing embedded software, IoT real-time solutions,
-                            device-drivers and
-                            hardware abstraction layer (HAL) for ARM, microcontrollers, and other platforms, using C++,
-                            C and assembly languages.
-                        </p>
-                    </div>
-                </div>
-            </div>
+        <div class="plate" aria-hidden="true">
+          <img src="./assets/board.svg" width="784" height="604" alt="" fetchpriority="high">
+          <svg class="labels" viewBox="0 0 784 604" fill="none">
+            <path d="M334 189 231 86H121"/><circle cx="334" cy="189" r="5"/>
+            <text x="121" y="75">MCU</text>
+            <path d="M600 193 663 130H731"/><circle cx="600" cy="193" r="5"/>
+            <text x="731" y="119" text-anchor="end">I/O</text>
+            <path d="M521 401 612 492H711"/><circle cx="521" cy="401" r="5"/>
+            <text x="711" y="481" text-anchor="end">PCB</text>
+          </svg>
         </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section class="container mt-5 text-center">
-        <h2 class="section-title">About Me</h2>
-        <div class="divider"></div>
-
-        <p class="lead">
-            I'm Davide Cantini, a registered software engineer, graduated in Italy, with over 15 years of experience
-            working in diverse environments, including startups, academic laboratories, and multinational companies. My
-            expertise spans advanced technologies for developing embedded systems, full-stack, and cross-platform
-            applications.
-
-            I have a natural inclination and professional commitment to writing clean, efficient, and optimized code,
-            with meticulous attention to detail.
-            Every solution I deliver is <strong>testable</strong>,
-            <strong>maintainable</strong>, and <strong>scalable</strong>, applying modern software architecture
-            principles such as <strong>CLEAN architecture</strong>. My goal is to provide <strong>high-quality
-                software</strong> that is robust, flexible, reliable, and easy to adapt as your business grows.
-        </p>
+    <section id="services" class="wrap services">
+      <h2 class="rule-title">Engineering services</h2>
+      <div class="service-list">
+        <article class="service">
+          <svg class="icon pictogram" aria-hidden="true"><use href="#i-chip"/></svg>
+          <h3>Legacy firmware migration</h3>
+          <p>Move an existing product to a new microcontroller, operating system or toolchain while keeping its external interfaces stable.</p>
+          <details>
+            <summary>Typical deliverables</summary>
+            <p>A migration plan, ported source code, reproducible build instructions and regression test results.</p>
+          </details>
+        </article>
+        <article class="service">
+          <svg class="icon pictogram" aria-hidden="true"><use href="#i-bench"/></svg>
+          <h3>Test bench modernization</h3>
+          <p>Replace obsolete test software or PCs while retaining working instruments, fixtures and production test procedures.</p>
+          <details>
+            <summary>Typical deliverables</summary>
+            <p>Updated test software, documented instrument interfaces and a comparison of measurements and pass/fail decisions.</p>
+          </details>
+        </article>
+        <article class="service">
+          <svg class="icon pictogram" aria-hidden="true"><use href="#i-bridge"/></svg>
+          <h3>Embedded systems integration</h3>
+          <p>Resolve interoperability problems by tracing failures across hardware, firmware and third-party software.</p>
+          <details>
+            <summary>Typical deliverables</summary>
+            <p>A reproducible test case, analysis of protocol traces and a verified fix or a documented third-party limitation.</p>
+          </details>
+        </article>
+        <article class="service">
+          <svg class="icon pictogram" aria-hidden="true"><use href="#i-verify"/></svg>
+          <h3>Functional verification</h3>
+          <p>Compare the original and updated systems under the same inputs, including timing, boundary conditions and error handling.</p>
+          <details>
+            <summary>Typical deliverables</summary>
+            <p>Repeatable tests, agreed tolerance limits, a report of observed differences and any gaps in coverage.</p>
+          </details>
+        </article>
+      </div>
     </section>
 
-    <!-- Contact Section with Alternating Background -->
-    <section id="contact" class="section-alt text-center">
-        <h2 class="section-title">Contact Me</h2>
-        <div class="divider"></div>
-        <p class="lead">Have a project in mind or want to work together? Get in touch!</p>
-        <a href="mailto:info@cantini.dev" class="btn btn-primary">Email Me</a>
-
-        <p class="mt-3">Or send an email directly to <a href="mailto:info@cantini.dev">info@cantini.dev</a></p>
+    <section id="example" class="example">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Example investigation</p>
+          <h2>The device is online. Why won’t the relay switch?</h2>
+          <p>Suppose an ONVIF device appears in a video management system, but clicking the control has no effect. Is the fault in the firmware, the network or the application?</p>
+          <p>In this example, a trace at the device shows discovery and relay enumeration, but no switching request. The next step is to check what the application sends and compare it with a working client before changing the firmware.</p>
+        </div>
+        <figure class="trace">
+          <figcaption><svg class="icon" aria-hidden="true"><use href="#i-scope"/></svg> Illustrative ONVIF exchange</figcaption>
+          <div class="row">
+            <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+            <div><code>ProbeMatches</code><span>The application discovers the device.</span></div>
+          </div>
+          <div class="row">
+            <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+            <div><code>GetRelayOutputs</code><span>The device returns the list of relays.</span></div>
+          </div>
+          <div class="row issue">
+            <svg class="icon" aria-hidden="true"><use href="#i-issue"/></svg>
+            <div><code>SetRelayOutputState</code><span>No command reaches the device during the test.</span></div>
+          </div>
+        </figure>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="mt-5">
-        <p>&copy; <span id="year"></span> Davide Cantini. All Rights Reserved.</p>
-        <p>Find me on <a href="https://linkedin.com/in/davidecantini" target="_blank">LinkedIn</a> | <a
-                href="https://github.com/davidecantini" target="_blank">GitHub</a></p>
-        <p>Partita IVA: 02520770500</p>
-    </footer>
+    <section id="approach" class="wrap process">
+      <h2 class="rule-title">How I work</h2>
+      <ol class="steps">
+        <li>
+          <h3>Define the problem</h3>
+          <p>We identify the failure or planned change, the equipment available for testing and the behaviour that must be preserved.</p>
+        </li>
+        <li>
+          <h3>Agree on the scope</h3>
+          <p>I propose the work, deliverables and acceptance tests. If the system is poorly documented, we can start with a separate technical assessment.</p>
+        </li>
+        <li>
+          <h3>Implement and verify</h3>
+          <p>I carry out the work, run the agreed tests and hand over the results, source changes and instructions your team needs to repeat them.</p>
+        </li>
+      </ol>
+      <p class="scope">I offer fixed-price proposals when we can agree on the scope and acceptance criteria in advance.</p>
+    </section>
 
-    <!-- JavaScript to insert the current year -->
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+    <section id="about" class="about">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2>Davide Cantini</h2>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#i-location"/></svg> Pisa, Italy</p>
+          <a class="link" href="https://linkedin.com/in/davidecantini">LinkedIn profile <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+        <div class="bio">
+          <p>I’m a registered engineer in Italy with over 15 years of experience in software development. At Motorola I worked on device drivers and hardware abstraction layers. Today I work across embedded firmware, communication protocols and the software that controls connected devices.</p>
+          <h3>For engineering partners</h3>
+          <p>I also work with engineering consultancies and system integrators. I can take responsibility for a specific part of a larger project, coordinate directly with your engineers and document the work for handover.</p>
+        </div>
+      </div>
+    </section>
 
-    <!-- Bootstrap JS CDN (Optional) -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <section id="contact" class="wrap contact">
+      <div>
+        <h2>Discuss a technical challenge</h2>
+        <p>Tell me what the system does, what needs to change and where you’re stuck. A short, non-confidential description in English or Italian is enough to get started.</p>
+      </div>
+      <a class="email" href="mailto:info@cantini.dev">info@cantini.dev <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© Davide Cantini</span>
+      <span>VAT no. IT02520770500</span>
+      <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+  </footer>
 </body>
-
 </html>

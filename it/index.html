@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistemi embedded e migrazione firmware | Davide Cantini</title>
+  <meta name="description" content="Ingegnere libero professionista a Pisa. Migrazione firmware, ammodernamento di banchi di collaudo, integrazione di dispositivi e verifica funzionale per l’industria.">
+  <link rel="canonical" href="https://cantini.dev/it/">
+  <link rel="alternate" hreflang="en" href="https://cantini.dev/">
+  <link rel="alternate" hreflang="it" href="https://cantini.dev/it/">
+  <link rel="alternate" hreflang="x-default" href="https://cantini.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sistemi embedded e migrazione firmware | Davide Cantini">
+  <meta property="og:description" content="Ingegnere libero professionista a Pisa. Migrazione firmware, ammodernamento di banchi di collaudo, integrazione di dispositivi e verifica funzionale per l’industria.">
+  <meta property="og:url" content="https://cantini.dev/it/">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://cantini.dev/assets/social.png">
+  <meta property="og:image:alt" content="Davide Cantini — Sistemi embedded">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../menu.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://cantini.dev/#davide-cantini",
+    "name": "Davide Cantini",
+    "url": "https://cantini.dev/",
+    "jobTitle": "Ingegnere libero professionista",
+    "email": "mailto:info@cantini.dev",
+    "sameAs": [
+      "https://linkedin.com/in/davidecantini"
+    ],
+    "knowsLanguage": [
+      "it",
+      "en"
+    ],
+    "knowsAbout": [
+      "Migrazione firmware",
+      "Banchi di collaudo",
+      "Integrazione di sistemi embedded",
+      "Verifica funzionale"
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip button" href="#main">Vai al contenuto</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="i-location" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="i-scope" viewBox="0 0 24 24"><path d="M1 12h5V5h5v14h5v-7h7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-issue" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v6m0 4h.01"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 48 48"><rect x="9" y="9" width="30" height="30" rx="3"/><rect x="16" y="16" width="16" height="16" rx="1"/><path d="M15 3v6m6-6v6m6-6v6m6-6v6M15 39v6m6-6v6m6-6v6m6-6v6M3 15h6m-6 6h6m-6 6h6m-6 6h6m30-18h6m-6 6h6m-6 6h6m-6 6h6"/></symbol>
+    <symbol id="i-bench" viewBox="0 0 48 48"><rect x="3" y="7" width="42" height="31" rx="3"/><rect x="8" y="12" width="24" height="20" rx="1"/><path d="M11 23h4l3-7 4 12 3-7h4M9 41h5m20 0h5m-2-26h3m-3 5h3"/><circle cx="38.5" cy="29" r="2.7"/></symbol>
+    <symbol id="i-bridge" viewBox="0 0 48 48"><rect x="3" y="16" width="12" height="16" rx="2"/><rect x="33" y="16" width="12" height="16" rx="2"/><path d="M9 16V9h22l-4-4m4 4-4 4m12 19v7H17l4 4m-4-4 4-4M15 24h18"/><circle cx="9" cy="24" r="1"/><circle cx="39" cy="24" r="1"/></symbol>
+    <symbol id="i-verify" viewBox="0 0 48 48"><path d="M36 21V10a3 3 0 0 0-3-3h-5M12 7H7a3 3 0 0 0-3 3v30a3 3 0 0 0 3 3h16"/><rect x="12" y="4" width="16" height="7" rx="2"/><path d="M11 18h17M11 25h10M11 32h6"/><circle cx="34" cy="33" r="11"/><path d="m29 33 3.5 3.5L39 30"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">
+        <img src="../assets/mark.svg" width="40" height="40" alt="">
+        Davide Cantini
+      </a>
+      <nav class="desktop-nav" aria-label="Navigazione principale">
+        <a href="#servizi">Servizi</a>
+        <a href="#esempio">Esempio</a>
+        <a href="#metodo">Metodo</a>
+        <a href="#profilo">Profilo</a>
+      </nav>
+      <div class="tools">
+        <nav class="languages" aria-label="Lingua">
+          <a lang="en" hreflang="en" href="../index.html" aria-label="English">EN</a>
+          <span aria-hidden="true"></span>
+          <a lang="it" hreflang="it" href="../it/index.html" aria-label="Italiano" aria-current="page">IT</a>
+        </nav>
+        <a class="button" href="#contact">Contatti <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        <details class="menu">
+          <summary aria-label="Menu"><svg class="icon open" aria-hidden="true"><use href="#i-open"/></svg><svg class="icon close" aria-hidden="true"><use href="#i-close"/></svg></summary>
+          <nav aria-label="Navigazione mobile">
+            <a href="#servizi">Servizi</a>
+            <a href="#esempio">Esempio</a>
+            <a href="#metodo">Metodo</a>
+            <a href="#profilo">Profilo</a>
+            <a href="#contact">Contatti</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="eyebrow">Ingegnere libero professionista</p>
+          <h1>Rinnovare i sistemi industriali senza <span>perdere ciò che funziona.</span></h1>
+          <p class="description">Aiuto aziende manifatturiere e uffici tecnici ad aggiornare firmware e banchi di collaudo, risolvere problemi di integrazione e verificare il funzionamento dei prodotti dopo le modifiche.</p>
+          <div class="actions">
+            <a class="button" href="#contact">Parliamone <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="link" href="#servizi">Scopri i servizi <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+          </div>
+        </div>
+        <div class="plate" aria-hidden="true">
+          <img src="../assets/board.svg" width="784" height="604" alt="" fetchpriority="high">
+          <svg class="labels" viewBox="0 0 784 604" fill="none">
+            <path d="M334 189 231 86H121"/><circle cx="334" cy="189" r="5"/>
+            <text x="121" y="75">MCU</text>
+            <path d="M600 193 663 130H731"/><circle cx="600" cy="193" r="5"/>
+            <text x="731" y="119" text-anchor="end">I/O</text>
+            <path d="M521 401 612 492H711"/><circle cx="521" cy="401" r="5"/>
+            <text x="711" y="481" text-anchor="end">PCB</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="servizi" class="wrap services">
+      <h2 class="rule-title">Servizi di ingegneria</h2>
+      <div class="service-list">
+        <article class="service">
+          <svg class="icon pictogram" aria-hidden="true"><use href="#i-chip"/></svg>
+          <h3>Migrazione firmware</h3>
+          <p>Trasferisco il firmware di un prodotto su un nuovo microcontrollore o ambiente di sviluppo, preservando le interfacce con gli altri sistemi.</p>
+          <details>
+            <summary>Cosa consegno</summary>
+            <p>Piano di migrazione, codice sorgente aggiornato, istruzioni di compilazione e risultati dei test di regressione.</p>
+          </details>
+        </article>
+        <article class="service">
+          <svg class="icon pictogram" aria-hidden="true"><use href="#i-bench"/></svg>
+          <h3>Banchi di collaudo</h3>
+          <p>Aggiorno il software e i PC di collaudo mantenendo, dove possibile, gli strumenti, le attrezzature e le procedure già in uso in produzione.</p>
+          <details>
+            <summary>Cosa consegno</summary>
+            <p>Software di collaudo aggiornato, documentazione delle interfacce e confronto fra le misure e gli esiti dei due sistemi.</p>
+          </details>
+        </article>
+        <article class="service">
+          <svg class="icon pictogram" aria-hidden="true"><use href="#i-bridge"/></svg>
+          <h3>Integrazione di sistemi embedded</h3>
+          <p>Analizzo le interazioni tra elettronica, driver, firmware e software di terze parti per individuare le cause dei problemi di comunicazione.</p>
+          <details>
+            <summary>Cosa consegno</summary>
+            <p>Procedura per riprodurre il problema, analisi del traffico e correzione verificata o documentazione del limite riscontrato.</p>
+          </details>
+        </article>
+        <article class="service">
+          <svg class="icon pictogram" aria-hidden="true"><use href="#i-verify"/></svg>
+          <h3>Verifica funzionale</h3>
+          <p>Confronto il sistema originale e quello aggiornato a parità di ingressi, verificando tempi di risposta, condizioni limite e gestione degli errori.</p>
+          <details>
+            <summary>Cosa consegno</summary>
+            <p>Prove ripetibili, tolleranze concordate, rapporto sulle differenze osservate e indicazione delle funzioni rimaste da verificare.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="esempio" class="example">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Esempio di indagine</p>
+          <h2>Il dispositivo è in linea. Perché il relè non scatta?</h2>
+          <p>Immaginiamo che un software di videosorveglianza rilevi un dispositivo ONVIF, ma che il comando sullo schermo non azioni il relè. Il problema è nel firmware, nella rete o nell’applicazione?</p>
+          <p>In questo esempio, il traffico acquisito sul dispositivo mostra le richieste di identificazione e di elenco dei relè. Manca il comando di attivazione. Prima di intervenire sul firmware, verificherei cosa invia il software e lo confronterei con un client funzionante.</p>
+        </div>
+        <figure class="trace">
+          <figcaption><svg class="icon" aria-hidden="true"><use href="#i-scope"/></svg> Esempio di traffico ONVIF</figcaption>
+          <div class="row">
+            <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+            <div><code>ProbeMatches</code><span>Il software individua il dispositivo.</span></div>
+          </div>
+          <div class="row">
+            <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+            <div><code>GetRelayOutputs</code><span>Il dispositivo restituisce l’elenco dei relè.</span></div>
+          </div>
+          <div class="row issue">
+            <svg class="icon" aria-hidden="true"><use href="#i-issue"/></svg>
+            <div><code>SetRelayOutputState</code><span>Durante la prova non arriva alcun comando di attivazione.</span></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="metodo" class="wrap process">
+      <h2 class="rule-title">Come lavoro</h2>
+      <ol class="steps">
+        <li>
+          <h3>Definizione del problema</h3>
+          <p>Identifichiamo il guasto o la modifica richiesta, le attrezzature disponibili per le prove e le funzioni da preservare.</p>
+        </li>
+        <li>
+          <h3>Proposta di intervento</h3>
+          <p>Concordiamo attività, materiali da consegnare e criteri di accettazione. Se manca la documentazione, posso iniziare con un incarico di analisi preliminare.</p>
+        </li>
+        <li>
+          <h3>Intervento e verifica</h3>
+          <p>Realizzo le modifiche, eseguo le prove concordate e consegno i risultati, i sorgenti aggiornati e le istruzioni per ripetere i test.</p>
+        </li>
+      </ol>
+      <p class="scope">Per gli incarichi con attività e criteri di accettazione definiti in anticipo, propongo anche preventivi a corpo.</p>
+    </section>
+
+    <section id="profilo" class="about">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Profilo</p>
+          <h2>Davide Cantini</h2>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#i-location"/></svg> Provincia di Pisa, Italia</p>
+          <a class="link" href="https://linkedin.com/in/davidecantini">Profilo LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+        <div class="bio">
+          <p>Sono iscritto all’Albo degli Ingegneri e mi occupo di sviluppo software da oltre 15 anni. In Motorola ho lavorato su driver e livelli di astrazione hardware. Oggi mi occupo di firmware embedded, protocolli di comunicazione e applicazioni per la gestione di dispositivi connessi.</p>
+          <h3>Collaborazioni con società di ingegneria</h3>
+          <p>Collaboro con studi tecnici, società di ingegneria e integratori di sistemi. Posso seguire in autonomia una parte del progetto, coordinarmi con i vostri tecnici e documentare il lavoro per il passaggio di consegne.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <div>
+        <h2>Parliamo del vostro progetto</h2>
+        <p>Scrivetemi a cosa serve il sistema, cosa volete modificare e quali difficoltà avete incontrato. Per iniziare bastano poche righe, senza informazioni riservate, in italiano o in inglese.</p>
+      </div>
+      <a class="email" href="mailto:info@cantini.dev">info@cantini.dev <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© Davide Cantini</span>
+      <span>P. IVA 02520770500</span>
+      <a href="#top">Torna in alto <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
